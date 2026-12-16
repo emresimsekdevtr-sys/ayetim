@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayetim — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #0F4C3A;
+      --accent: #C5A059;
+      --bg: #F4EFE6;
+      --surface: #FAF8F3;
+      --border: #E4DDD0;
+      --text: #1A2421;
+      --muted: #5A6B64;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 56px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #0F4C3A, #082D22);
+      color: #FAF8F3;
+      border-radius: 20px;
+      padding: 28px 24px;
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .header h1 {
+      margin: 0 0 4px;
+      font-size: 1.75rem;
+      color: #F0D99D;
+    }
+
+    .header p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: rgba(250, 248, 243, 0.85);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #FAF8F3;
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 8px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #1A2421;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.18rem;
+      margin-top: 24px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    p, li {
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      background: #ECE6DA;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .card, .header {
+        padding: 20px 18px;
+      }
+      .header h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>Ayetim</h1>
+        <p id="header-sub">Gizlilik Politikası • com.dev.tr.ayetim</p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Dil Seçimi / Language">
+        <button class="lang-btn active" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <!-- TÜRKÇE -->
+      <section id="content-tr">
+        <p class="meta">
+          <strong>Son Güncelleme:</strong> 17 Aralık 2026 &nbsp;|&nbsp;
+          <strong>Uygulama:</strong> Ayetim &nbsp;|&nbsp;
+          <strong>Paket Kimliği:</strong> <code>com.dev.tr.ayetim</code>
+        </p>
+
+        <p>
+          Ayetim ("Uygulama"), kullanıcılarının gizliliğine ve kişisel verilerinin korunmasına önem verir.
+          Bu Gizlilik Politikası, Uygulamayı kullandığınızda hangi verilerin nasıl işlendiğini açıklar.
+        </p>
+
+        <h2>1. Cihazda Saklanan Veriler</h2>
+        <p>
+          Ayetim, hesap oluşturma veya giriş yapma gerektirmez. Geliştirici olarak adınız, e-posta adresiniz,
+          telefon numaranız veya konumunuz gibi kişisel verilerinizi <strong>toplamaz ve kendi sunucularımızda saklamayız</strong>.
+        </p>
+        <p>Aşağıdaki veriler <strong>yalnızca kendi cihazınızdaki yerel veritabanında</strong> saklanır:</p>
+        <ul>
+          <li>Favori ayetleriniz</li>
+          <li>Oluşturduğunuz özel koleksiyonlar ve içindeki ayetler</li>
+          <li>Son okunan / dinlenen sure ve ayet konumu ("Kaldığın Yerden Devam Et")</li>
+          <li>Tema (açık/koyu) ve yazı boyutu tercihleri</li>
+        </ul>
+        <p>Bu yerel veriler hiçbir dış sunucuya aktarılmaz.</p>
+
+        <h2>2. Sesli Tilavet ve İnternet Erişimi</h2>
+        <p>
+          Kur'an-ı Kerim metni ve Türkçe meali cihazınızda çevrimdışı olarak sunulur.
+          <strong>Ayet-ayet sesli tilavet (sesli okuma)</strong> özelliği kullanıldığında, ses dosyalarını
+          (<code>everyayah.com</code> üzerinden Mişari Râşid el-Efâsî tilaveti) güvenli HTTPS bağlantısı ile
+          oynatabilmek için internet erişimi (<code>INTERNET</code> izni) kullanılır. Ses akışı sırasında
+          tarafımızca herhangi bir kullanıcı kimliği veya kişisel veri kaydedilmez.
+        </p>
+
+        <h2>3. Paylaşım ve Harici Bağlantılar</h2>
+        <ul>
+          <li><strong>Ayet Paylaşımı:</strong> Bir ayeti paylaşmak istediğinizde, cihazınızın yerel paylaşım menüsü yalnızca sizin açık işleminizle açılır.</li>
+          <li><strong>Diğer Uygulamalarımız Bağlantısı:</strong> Ana sayfada yer alan harici mağaza bağlantısı (ör. <em>Ezan Vakti</em>), Google Play Store sayfasını açmak için cihazınızın tarayıcısını veya Play Store uygulamasını kullanır.</li>
+        </ul>
+
+        <h2>4. Reklamlar ve Üçüncü Taraf Hizmetler (Google AdMob)</h2>
+        <p>
+          Uygulama içinde gönüllü destek ve ödüllü reklam gösterimi için <strong>Google Mobile Ads (AdMob)</strong> SDK'sı kullanılmaktadır.
+          Google AdMob; reklamların sunulması, reklam performansının ölçülmesi (analiz) ve geçersiz tıklama/sahtekarlığın önlenmesi
+          amaçlarıyla <strong>Android Reklam Kimliği (<code>AD_ID</code>)</strong>, cihaz bilgileri, IP adresi ve reklam etkileşim
+          verilerini toplayabilir ve işleyebilir.
+        </p>
+        <p>
+          Google'ın veri işleme politikası hakkında ayrıntılı bilgi için:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        </p>
+        <p>
+          Cihazınızın ayarlarından reklam kişiselleştirmeyi dilediğiniz zaman sıfırlayabilir veya sınırlandırabilirsiniz
+          (<em>Ayarlar → Google → Reklamlar</em>).
+        </p>
+
+        <h2>5. Çocukların Gizliliği</h2>
+        <p>
+          Ayetim, 13 yaş ve üzeri genel kullanıcı kitlesine yöneliktir ve 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz.
+        </p>
+
+        <h2>6. Verilerin Silinmesi</h2>
+        <p>
+          Cihazınızda tutulan tüm favori, koleksiyon ve tercih verilerini silmek için telefonunuzun uygulama ayarlarından
+          <strong>Uygulama Verilerini Temizle</strong> seçeneğini kullanabilir veya <strong>Ayetim</strong> uygulamasını kaldırabilirsiniz.
+        </p>
+
+        <h2>7. İletişim</h2>
+        <p>
+          Bu Gizlilik Politikası ile ilgili sorularınız için bizimle iletişime geçebilirsiniz:<br />
+          <strong>E-posta:</strong> <code>[BURAYA_DESTEK_EPOSTANIZI_YAZIN]</code>
+        </p>
+      </section>
+
+      <!-- ENGLISH -->
+      <section id="content-en" class="hidden">
+        <p class="meta">
+          <strong>Last Updated:</strong> December 17, 2026 &nbsp;|&nbsp;
+          <strong>App:</strong> Ayetim &nbsp;|&nbsp;
+          <strong>Package Name:</strong> <code>com.dev.tr.ayetim</code>
+        </p>
+
+        <p>
+          Ayetim ("the App") respects your privacy and is committed to protecting your information.
+          This Privacy Policy explains how data is handled when you use the App.
+        </p>
+
+        <h2>1. Information Stored Locally on Your Device</h2>
+        <p>
+          Ayetim does not require account registration or sign-in. We <strong>do not collect, store, or transmit</strong>
+          your name, email address, phone number, or precise location to our own servers.
+        </p>
+        <p>The following preferences and study data are stored <strong>exclusively locally on your device</strong>:</p>
+        <ul>
+          <li>Bookmarked (favorite) verses</li>
+          <li>Custom verse collections</li>
+          <li>Last read / listened surah and verse position ("Continue Reading")</li>
+          <li>Theme (light/dark) and font size settings</li>
+        </ul>
+        <p>This local data never leaves your device.</p>
+
+        <h2>2. Audio Recitation &amp; Network Access</h2>
+        <p>
+          The Quran Arabic text and Turkish translation work offline on your device. When you use the
+          <strong>verse-by-verse audio recitation</strong> feature, the App uses your internet connection
+          (<code>INTERNET</code> permission) to stream MP3 recitation files securely over HTTPS (from <code>everyayah.com</code>).
+          We do not log or associate any personal identity with audio playback requests.
+        </p>
+
+        <h2>3. Sharing &amp; External Links</h2>
+        <ul>
+          <li><strong>Verse Sharing:</strong> When you choose to share a verse, the App invokes your device's native share sheet solely upon your explicit action.</li>
+          <li><strong>External App Links:</strong> Tapping links in the "Our Other Apps" section (e.g., <em>Ezan Vakti</em>) opens the corresponding Google Play Store listing outside the App.</li>
+        </ul>
+
+        <h2>4. Advertising &amp; Third-Party SDKs (Google AdMob)</h2>
+        <p>
+          The App integrates <strong>Google Mobile Ads (AdMob)</strong> to display rewarded advertisements.
+          To deliver ads, measure ad performance (analytics), and prevent fraud or invalid traffic, Google AdMob may collect and
+          process your <strong>Android Advertising ID (<code>AD_ID</code>)</strong>, device identifiers, IP address, and ad interaction
+          diagnostics in accordance with Google's Privacy Policy:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        </p>
+        <p>
+          You can reset or opt out of personalized ads at any time in your Android device settings
+          (<em>Settings → Google → Ads</em>).
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Ayetim is intended for a general audience aged 13 and older and does not knowingly collect personal data from children under 13.
+        </p>
+
+        <h2>6. Data Deletion</h2>
+        <p>
+          Because your favorites, collections, and reading settings are stored locally on your device, you can permanently delete
+          all of them at any time by clearing the App's storage in your device settings or uninstalling the App.
+        </p>
+
+        <h2>7. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy, please contact us at:<br />
+          <strong>Email:</strong> <code>[YOUR_SUPPORT_EMAIL_HERE]</code>
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isTr = lang === 'tr';
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('header-sub').textContent = isTr
+        ? 'Gizlilik Politikası • com.dev.tr.ayetim'
+        : 'Privacy Policy • com.dev.tr.ayetim';
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
